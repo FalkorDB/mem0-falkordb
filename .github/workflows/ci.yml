@@ -96,7 +96,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install ruff
-        run: uv tool install ruff
+        run: uv tool install ruff==0.15.14
 
       - name: Check formatting
         run: ruff format --check src/ tests/ demo/
